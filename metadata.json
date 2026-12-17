@@ -1,0 +1,6 @@
+{
+  "name": "GRANNY",
+  "description": "3D First-Person Survival Horror Game — Escape Granny's House in 5 Days.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
